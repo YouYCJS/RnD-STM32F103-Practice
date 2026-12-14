@@ -4,7 +4,7 @@
 > ESP32 에서 쓰던 모터 제어 펌웨어를 STM32H755 로 옮기기 전에, 필요한 기능(상보 PWM · 데드타임 · PWM 동기 ADC · 하드웨어 차단 · RTOS 일 나누기)을
 > 싼 F103 보드로 하나씩 먼저 해 본 연습 모음입니다.
 >
-> 본 프로젝트: [MotorDriver-Firmware-STM32H755](https://github.com/YouYCJS/Personal-MotorDriver-Firmware-STM32H755) (비공개)
+> 본 프로젝트: [MotorDriver-Firmware-STM32H755](https://github.com/YouYCJS/Personal-MotorDriver-Firmware-STM32H755)
 
 ## 개요
 - **보드**: NUCLEO-F103RB (STM32F103RB, Cortex-M3)
