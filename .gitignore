@@ -1,0 +1,20 @@
+# 빌드 결과물
+Debug/
+Release/
+*.elf
+*.map
+*.o
+*.d
+*.su
+*.list
+*.bin
+*.hex
+# STM32CubeIDE 작업공간 · 개인 설정
+.metadata/
+*.launch
+# 파이썬
+.venv/
+__pycache__/
+# OS
+Thumbs.db
+desktop.ini
